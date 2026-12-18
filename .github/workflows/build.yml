@@ -79,4 +79,4 @@ jobs:
           git commit -m "Build ${GITHUB_SHA}" || exit 0
           git push -u origin HEAD:builds --force
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}￼Enter
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
