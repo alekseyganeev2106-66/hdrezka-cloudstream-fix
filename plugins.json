@@ -1,1 +1,25 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=hdrezka.ag&sz=%size%",
+        "fileHash": "sha256-7d06745c4084ac71db62bd07e6294ae28ae8ccc6dad6e635c62fe7c364e25c79",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/alekseyganeev2106-66/hdrezka-cloudstream-fix",
+        "fileSize": 54998,
+        "status": 1,
+        "language": "ru",
+        "authors": [
+            "Hexated",
+            "lxnhere"
+        ],
+        "tvTypes": [
+            "AsianDrama",
+            "Anime",
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 14,
+        "internalName": "HDrezkaProvider",
+        "url": "https://raw.githubusercontent.com/alekseyganeev2106-66/hdrezka-cloudstream-fix/builds/HDrezkaProvider.cs3",
+        "name": "HDrezkaProvider"
+    }
+]
